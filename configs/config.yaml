@@ -1,0 +1,23 @@
+# ============================================================
+#  Fichier de configuration central du pipeline scientifique
+#  Tous les hyperparamètres sont externalisés ici.
+#  Ne jamais coder ces valeurs en dur dans les scripts Python.
+# ============================================================
+
+project:
+  name: "Air Quality Stability"
+  random_seed: 42
+
+data:
+  raw_path: "data/raw_data.csv"
+  target_column: "pm25"
+  test_size: 0.2
+
+preprocessing:
+  handle_missing: "median"       # stratégie d'imputation : 'median' | 'mean' | 'drop'
+  outlier_threshold: 1.5         # multiplicateur IQR pour le clipping des outliers
+  scale_features: true           # appliquer StandardScaler sur les features
+
+output:
+  figures_dir: "outputs/figures"
+  models_dir: "outputs/models"

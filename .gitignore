@@ -1,0 +1,43 @@
+# ============================================================
+#  .gitignore scientifique — projet air_quality_stability
+# ============================================================
+
+# --- Caches Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyc
+
+# --- Œufs et distributions Python ---
+*.egg-info/
+dist/
+build/
+
+# --- Contenu des répertoires de données (l'architecture est conservée via .gitkeep) ---
+data/*.csv
+data/*.xlsx
+data/*.parquet
+data/*.json
+data/*.zip
+data/*.gz
+
+# --- Sorties générées (figures, modèles enregistrés) ---
+outputs/
+
+# --- Checkpoints Jupyter Notebooks ---
+.ipynb_checkpoints/
+*.ipynb
+
+# --- Environnements virtuels ---
+.env
+.venv
+env/
+venv/
+
+# --- Fichiers système macOS ---
+.DS_Store
+
+# --- Couverture de tests ---
+.coverage
+htmlcov/
+.pytest_cache/
